@@ -1,2 +1,2 @@
 # panino
-The place 🥪 where you share the flags
+The place 🥪 where you celebrate your flags
